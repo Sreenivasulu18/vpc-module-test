@@ -5,3 +5,15 @@ output "vpc_id"{
 # output "azs" {
 #     value = data.aws_availability_zones.available
 # }
+
+output "public_subnet_ids"{
+	value = module.vpc.public_subnet_ids
+}
+
+# output "private_subnet_ids"{
+# 	value = module.vpc.private[*].id
+# }
+
+# output "database_subnet_ids"{
+# 	value = module.vpc.database[*].id
+# }
